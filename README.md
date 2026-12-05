@@ -251,6 +251,6 @@ The local `.swytchcode/tooling.json` and workspace configuration files are machi
 
 ## Author
 
-**Urvee .S. Bettadapur**
+**Urvee S Bettadapur**
 
 Developed as an independent Python project, initially undertaken as part of the Swytchcode PPI challenge.
